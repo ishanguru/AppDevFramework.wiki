@@ -1,8 +1,8 @@
 Welcome to the AppDevFramework wiki!
 
 
-### ImHere
-- [About the Application](wiki/About-ImHere)
+### EverTweet
+- [About the Application](wiki/About-EverTweet)
 ### Installing ImHere
 - [Preparing your environment](wiki/Preparing-Your-Environment)
 - [Installing ImHere](wiki/Installing-ImHere)
