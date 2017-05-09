@@ -16,4 +16,4 @@ Welcome to the AppDevFramework wiki!
 
 ### Example: EverTweet
 - [About the Application](wiki/About-the-Application)
-- [Check out the EverTweet code!](Code/example)
+- [Check out the EverTweet code!](https://github.com/nyletara/AppDevFramework/tree/master/example)
