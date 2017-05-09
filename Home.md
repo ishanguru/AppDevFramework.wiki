@@ -2,6 +2,9 @@ Welcome to the AppDevFramework wiki!
 
 ### Introduction
 - [Introduction to Service Oriented Design](wiki/SOA-Introduction)
+   - [Monolithic Architecture](wiki/Monolithic)
+   - [Service-Oriented Architecture](wiki/SOA)
+   - [Serverless SOA](wiki/ServerlessSOA)
 - [Goal of our Framework](wiki/Goal)
 
 ### Preparing Your Environment
