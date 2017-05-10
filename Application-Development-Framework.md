@@ -35,7 +35,7 @@ Welcome to the AppDevFramework wiki!
 - [Deploying on EC2 (Optional)](wiki/SSOAEC2)
 - [Test the Application](wiki/SSOATest)
 
-### Part 3: Migrating to Serverless Service-oriented Design
+### Part 3: Migrating to Serverless Service-Oriented Design
 - [What it comes with](wiki/LSOABuiltIn)
 - [Your task: Moving to AWS Lambda](wiki/LSOATask)
 - [What is AWS Lambda?](wiki/Lambda)
