@@ -48,6 +48,7 @@ Welcome to the AppDevFramework wiki!
 
 ### Example: EverTweet
 - [About the Application](wiki/About-the-Application)
+- [Development Process](wiki/Evertweet-Development-Process)
 - [How it Links to the Framework](wiki/linktoframe)
 - [Check out the EverTweet code!](https://github.com/nyletara/AppDevFramework/tree/master/example)
 
