@@ -32,7 +32,7 @@ Welcome to the AppDevFramework wiki!
 - [Application Structure](wiki/SSOAstructure)
 - [Building the Features](wiki/SSOAFeatures)
 - [Running the Application](wiki/runSSOA)
-- [Deploying on EC2 (Optional)](wiki/SSOAEC2)
+- [Deploying on EC2 (Optional)](wiki/EC2)
 - [Test the Application](wiki/SSOATest)
 
 ### Part 3: Migrating to Serverless Service-Oriented Design
