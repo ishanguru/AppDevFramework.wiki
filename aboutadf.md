@@ -1,6 +1,6 @@
 # Application Development Framework
 
-### Application development framework that facilitates quick and easy setups for three different architectures of a Flask application: monolithic, service-oriented with servers, and service-oriented without servers.
+Application development framework that facilitates quick and easy setups for three different architectures of a Flask application: monolithic, service-oriented with servers, and service-oriented without servers.
 
 ## Framework Details
 Each architecture structure is separated into its own subfolder and is set up to run onc the user fills in the dummy functions. The application frameworks are:
