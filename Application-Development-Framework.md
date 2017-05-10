@@ -26,7 +26,7 @@ Welcome to the AppDevFramework wiki!
 - [Deploying on EC2 (Optional)](wiki/MonoEC2)
 - [Test the Application](wiki/MonoTest)
 
-### Part 2: Designing the Server-based Service-Oriented Application
+### Part 2: Migrating to Server-based Service-Oriented Application
 - [What it comes with](wiki/SSOABuiltIn)
 - [Your task: Moving from Monolithic to SOA](wiki/SSOATask)
 - [Application Structure](wiki/SSOAstructure)
