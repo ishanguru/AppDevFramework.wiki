@@ -1,7 +1,7 @@
 Welcome to the AppDevFramework wiki!
 
 ### Introduction
-- [The Application Development Framework: What it is](wiki/aboutadf)
+- [The Application Development Framework: What it is](https://github.com/nyletara/AppDevFramework/wiki/aboutadf)
 - [Introduction to Service Oriented Design](wiki/SOA-Introduction)
    - [Monolithic Architecture](wiki/SOA-Introduction#Monolithic)
    - [Service-Oriented Architecture](wiki/SOA-Introduction#SOA)
