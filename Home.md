@@ -17,6 +17,14 @@ Welcome to the AppDevFramework wiki!
 - [Connect Travis and AWS](wiki/Connect-Travis-and-AWS)
 - [Test the Application](wiki/Test-the-Application)
 
+### Part 1: Designing the Monolithic App
+- [What it comes with]
+- [Your task]
+- [The Flask Servers]
+- [Building the Features]
+- [Deploying on EC2 (Optional)]
+- [Test the Application]
+
 ### Example: EverTweet
 - [About the Application](wiki/About-the-Application)
 - [Check out the EverTweet code!](https://github.com/nyletara/AppDevFramework/tree/master/example)
