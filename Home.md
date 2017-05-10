@@ -47,6 +47,7 @@ Welcome to the AppDevFramework wiki!
 
 ### Example: EverTweet
 - [About the Application](wiki/About-the-Application)
+- [How it Links to the Framework](wiki/linktoframe)
 - [Check out the EverTweet code!](https://github.com/nyletara/AppDevFramework/tree/master/example)
 
 ### Additional Information
@@ -54,7 +55,7 @@ Welcome to the AppDevFramework wiki!
 - [Deploying on AWS Elastic Beanstalk](wiki/EC2)
 - [Deploying on AWS Lambda](wiki/Lambda)
 - [Setting up the API Gateway](wiki/gateway)
-- [Services That Change The World: How *-as-a-service Applications are Revolutionizing Software Engineering](wiki/ishanpaper)
+- [Services That Change The World: How *-as-a-service Applications are Revolutionizing Software Engineering (Paper)](wiki/ishanpaper)
 - [Bryan's Paper](wiki/bryanpaper)
 - [Angel's Paper](wiki/angelspaper)
 - [Kevin's Paper](wiki/kevinspaper)
