@@ -18,12 +18,12 @@ Welcome to the AppDevFramework wiki!
 - [Test the Application](wiki/Test-the-Application)
 
 ### Part 1: Designing the Monolithic App
-- [What it comes with]
-- [Your task]
-- [The Flask Servers]
-- [Building the Features]
-- [Deploying on EC2 (Optional)]
-- [Test the Application]
+- [What it comes with](wiki/MonoBuiltIn)
+- [Your task](wiki/MonoTask)
+- [The Flask Servers](wiki/MonoFlask)
+- [Building the Features](wiki/MonoFeatures)
+- [Deploying on EC2 (Optional)](wiki/MonoEC2)
+- [Test the Application](wiki/MonoTest)
 
 ### Example: EverTweet
 - [About the Application](wiki/About-the-Application)
