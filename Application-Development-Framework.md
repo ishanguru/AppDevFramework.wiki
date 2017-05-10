@@ -23,7 +23,7 @@ Welcome to the AppDevFramework wiki!
 - [Your task](wiki/MonoTask)
 - [The Flask Server](wiki/MonoFlask)
 - [Building the Features](wiki/MonoFeatures)
-- [Deploying on EC2 (Optional)](wiki/MonoEC2)
+- [Deploying on EC2 (Optional)](wiki/EC2)
 - [Test the Application](wiki/MonoTest)
 
 ### Part 2: Migrating to Server-based Service-Oriented Application
