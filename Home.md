@@ -1,4 +1,4 @@
-Welcome to the AppDevFramework wiki!
+# Welcome to the AppDevFramework wiki!
 
 ### Introduction
 - [The Application Development Framework: What it is](https://github.com/nyletara/AppDevFramework/wiki/aboutadf)
